@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacker Hangman | Forca Estilo Hacker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="terminal-container">
+        <header class="status-bar">
+            <h1>>> INICIANDO DECODIFICAÇÃO DE CÓDIGO...</h1>
+        </header>
+
+        <div class="display-area">
+            <div id="password-display" class="password-display"></div>
+            <div id="attempts-log" class="attempts-log">
+                <div class="log-title">LOG DE TENTATIVAS DE CHAVE (Máximo 6):</div>
+                </div>
+        </div>
+
+        <div class="info-panel">
+            <p id="remaining-attempts" class="info-line"></p>
+            <p id="guessed-letters" class="info-line"></p>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="guess-input" maxlength="1" placeholder="DIGITE A CHAVE (Letra)" autofocus>
+            <button id="guess-button">PROCESSAR</button>
+        </div>
+        
+        <div id="game-message" class="game-message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
